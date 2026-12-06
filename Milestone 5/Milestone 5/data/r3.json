@@ -1,0 +1,1 @@
+{"restaurant_id":"r3","name":"Sushi Place","address":"300 Main Street","menu":[{"item_id":"roll","name":"California Roll","price_cents":1099,"available":true},{"item_id":"miso","name":"Miso Soup","price_cents":399,"available":true}]}

@@ -1,0 +1,1 @@
+{"restaurant_id":"r4","name":"Chicken Kitchen","address":"400 Main Street","menu":[{"item_id":"chicken","name":"Grilled Chicken Bowl","price_cents":1199,"available":true},{"item_id":"tea","name":"Iced Tea","price_cents":249,"available":true}]}

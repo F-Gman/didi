@@ -1,0 +1,19 @@
+digraph DiDi {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.55, ranksep=0.65, fontname="Arial", label="DiDi distributed food delivery architecture", labelloc=t, fontsize=18];
+  node [shape=box, style="rounded,filled", fillcolor="#e8f1fb", color="#356a9a", fontname="Arial", fontsize=11, margin="0.16,0.10"];
+  edge [fontname="Arial", fontsize=9, color="#475569", arrowsize=0.75];
+  customer [label="Customer\nP2P discovery + order workflow"];
+  driver [label="Driver clients\nclaim + delivery workflow"];
+  primary [label="Primary order service\nTCP :6000 + SQLite"];
+  backup [label="Passive backup\nTCP :6001 + replicated SQLite"];
+  ring [label="Restaurant peer ring\nTCP :7001–7005\nP2P lookup + coordinator election"];
+  {rank=same; customer; driver}
+  {rank=same; primary; backup}
+  customer -> ring [label="lookup / menu"];
+  customer -> primary [label="TCP order / status"];
+  driver -> primary [label="TCP claim / status"];
+  primary -> driver [label="UDP multicast offers"];
+  primary -> backup [label="synchronous full-state snapshot + ack"];
+  primary -> ring [label="catalog lookup + fenced coordination"];
+  ring -> ring [label="peer forwarding / election"];
+}

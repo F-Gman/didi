@@ -1,0 +1,1 @@
+{"restaurant_id":"r1","name":"Burger House","address":"100 Main Street","menu":[{"item_id":"burger","name":"Classic Burger","price_cents":899,"available":true},{"item_id":"fries","name":"French Fries","price_cents":299,"available":true}]}
