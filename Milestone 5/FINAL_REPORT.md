@@ -60,8 +60,9 @@ Fill in the actual team member names and contributions. Do not submit the placeh
 
 | Group member | Contribution |
 |---|---|
-| `[Member 1]` | `[Describe specific code, report, testing, or presentation work]` |
-| `[Member 2]` | `[Describe specific code, report, testing, or presentation work]` |
-| `[Member 3]` | `[Describe specific code, report, testing, or presentation work]` |
-| `[Member 4, if applicable]` | `[Describe specific code, report, testing, or presentation work]` |
+| `[Aranzazu Romero]` | `Prepare the system overview, architecture diagram, and milestone summary` |
+| `Frankie Guzman` | `Documented P2P restaurant lookup, and communication among services` |
+| `Matthew Olague` | `Prepared the replication strategy, consistency model, and backup behavior` |
+| `Naithen Ramirez` | `Outlined the order transaction workflow and fault detection/recovery design` |
+| `Shreyansh Sharma` | `Prepared run instructions, system limitations, and the final presentation checklist` |
 
