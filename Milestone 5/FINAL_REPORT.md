@@ -60,19 +60,9 @@ Fill in the actual team member names and contributions. Do not submit the placeh
 
 | Group member | Contribution |
 |---|---|
-| `[Member 1]` | `[Describe specific code, report, testing, or presentation work]` |
-| `[Member 2]` | `[Describe specific code, report, testing, or presentation work]` |
-| `[Member 3]` | `[Describe specific code, report, testing, or presentation work]` |
-| `[Member 4, if applicable]` | `[Describe specific code, report, testing, or presentation work]` |
-
-## 10. Final presentation / video plan
-
-Add the team's video link at submission time. A concise walkthrough should show:
-
-1. All services running and the system architecture.
-2. Customer restaurant discovery, including the P2P lookup path.
-3. An order being placed, claimed by a driver, prepared, picked up, and delivered.
-4. Service logs showing TCP communication, multicast offer, coordinator election/featured-slot requests, and replica sequence acknowledgements.
-5. A primary crash, manual standby promotion, client reconnection to port 6001, and a new order after recovery.
-6. Each member's actual contribution.
+| `[Aranzazu Romero]` | `Prepare the system overview, architecture diagram, and milestone summary` |
+| `Frankie Guzman` | `Documented P2P restaurant lookup, and communication among services` |
+| `Matthew Olague` | `Prepared the replication strategy, consistency model, and backup behavior` |
+| `Naithen Ramirez` | `Outlined the order transaction workflow and fault detection/recovery design` |
+| `Shreyansh Sharma` | `Prepared run instructions, system limitations, and the final presentation checklist` |
 
